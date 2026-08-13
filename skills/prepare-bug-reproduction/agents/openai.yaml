@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bug Reproduction Kit"
+  short_description: "Turn bug reports into reproducible evidence"
+  default_prompt: "Use $prepare-bug-reproduction to turn this bug report and repository into a minimal deterministic reproduction kit."

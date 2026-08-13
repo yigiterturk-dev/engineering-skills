@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dependency Supply-Chain Audit"
+  short_description: "Audit dependency reproducibility and trust"
+  default_prompt: "Use $audit-dependency-supply-chain to review this repository dependency and build chain for reproducibility, provenance, and compromise risks."

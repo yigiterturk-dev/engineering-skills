@@ -1,0 +1,4 @@
+interface:
+  display_name: "Safe Refactor Plan"
+  short_description: "Plan refactors around evidence and rollback"
+  default_prompt: "Use $plan-safe-refactor to map the change surface, characterization tests, migration sequence, and rollback plan for this refactor."

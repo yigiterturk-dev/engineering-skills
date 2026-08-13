@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Actions Hardening"
+  short_description: "Find unsafe CI permissions and trust paths"
+  default_prompt: "Use $harden-github-actions to audit this repository GitHub Actions workflows for permission, pinning, injection, and untrusted-code risks."

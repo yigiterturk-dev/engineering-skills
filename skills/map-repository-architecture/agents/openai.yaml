@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repository Architecture Map"
+  short_description: "Create an evidence-backed codebase map"
+  default_prompt: "Use $map-repository-architecture to produce an evidence-backed architecture map, entrypoint inventory, and dependency boundaries for this repository."

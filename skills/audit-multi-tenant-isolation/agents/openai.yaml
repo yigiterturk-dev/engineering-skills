@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multi-Tenant Isolation Audit"
+  short_description: "Trace tenant boundaries and access checks"
+  default_prompt: "Use $audit-multi-tenant-isolation to trace tenant identity, authorization, storage, cache, and job boundaries in this application."

@@ -1,0 +1,11 @@
+name: Unsafe
+on: pull_request_target
+permissions: write-all
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - run: echo "${{ github.event.pull_request.title }}"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Tool Boundary Review"
+  short_description: "Review agent tools for injection and excess authority"
+  default_prompt: "Use $review-ai-tool-boundaries to review this AI or agent system for prompt injection, unsafe tool authority, data leakage, and confirmation gaps."

@@ -6,16 +6,39 @@
 [![GitHub Release](https://img.shields.io/github/v/release/moriana55/engineering-skills?color=06b6d4)](https://github.com/moriana55/engineering-skills/releases)
 [![MIT License](https://img.shields.io/badge/license-MIT-0f172a.svg)](LICENSE)
 
-Three evidence-first agent skills for the awkward part of software work: deciding whether a repository is ready, finding integrations that fail open, and presenting engineering work without inflated claims.
+Fourteen evidence-first agent skills for reviewing, understanding, shipping, operating, and presenting software repositories without hand-wavy conclusions.
 
 Each skill includes a focused workflow, reference material, a dependency-free Python scanner, and automated fixture tests. The scanners collect review candidates; they do not pretend to replace engineering judgment.
 
 ## Skills
 
+### Security and trust boundaries
+
+| Skill | Use it to | Deterministic helper |
+| --- | --- | --- |
+| [`review-fail-closed-integrations`](skills/review-fail-closed-integrations) | Review secrets, webhooks, cron jobs, unsubscribe flows, and provider failures | `scan_integrations.py` |
+| [`harden-github-actions`](skills/harden-github-actions) | Trace unsafe workflow permissions, triggers, expressions, and mutable actions | `scan_workflows.py` |
+| [`audit-dependency-supply-chain`](skills/audit-dependency-supply-chain) | Review lockfiles, install hooks, mutable sources, and build provenance | `audit_dependencies.py` |
+| [`audit-multi-tenant-isolation`](skills/audit-multi-tenant-isolation) | Trace tenant context across queries, caches, jobs, storage, and admin paths | `scan_tenant_boundaries.py` |
+| [`review-ai-tool-boundaries`](skills/review-ai-tool-boundaries) | Review prompt injection, tool authority, egress, memory, and confirmation gaps | `scan_ai_boundaries.py` |
+
+### Delivery and operations
+
 | Skill | Use it to | Deterministic helper |
 | --- | --- | --- |
 | [`audit-production-readiness`](skills/audit-production-readiness) | Separate verified release evidence from blockers and runtime unknowns | `audit_repo.py` |
-| [`review-fail-closed-integrations`](skills/review-fail-closed-integrations) | Review secrets, webhooks, cron jobs, unsubscribe flows, and provider failures | `scan_integrations.py` |
+| [`review-database-migrations`](skills/review-database-migrations) | Review migration locks, data loss, backfills, compatibility, and rollback | `scan_migrations.py` |
+| [`review-observability-coverage`](skills/review-observability-coverage) | Map logs, metrics, traces, health checks, alerts, and blind spots | `scan_observability.py` |
+| [`build-incident-handoff`](skills/build-incident-handoff) | Turn incident evidence into a factual operator handoff and timeline | `build_timeline.py` |
+
+### Understanding and change
+
+| Skill | Use it to | Deterministic helper |
+| --- | --- | --- |
+| [`audit-api-contracts`](skills/audit-api-contracts) | Inventory endpoints and review validation, errors, auth, and compatibility | `audit_api.py` |
+| [`map-repository-architecture`](skills/map-repository-architecture) | Map entrypoints, modules, deployment evidence, and runtime boundaries | `map_architecture.py` |
+| [`plan-safe-refactor`](skills/plan-safe-refactor) | Map callers, tests, invariants, rollout stages, and rollback points | `map_change_surface.py` |
+| [`prepare-bug-reproduction`](skills/prepare-bug-reproduction) | Build a minimal, deterministic, privacy-safe reproduction kit | `collect_repro_context.py` |
 | [`build-portfolio-evidence-pack`](skills/build-portfolio-evidence-pack) | Turn repository facts into a credible README or case study | `collect_evidence.py` |
 
 ## Install
@@ -26,6 +49,12 @@ Clone the repository, then copy the skill you want into your Codex skills direct
 git clone https://github.com/moriana55/engineering-skills.git
 mkdir -p ~/.codex/skills
 cp -R engineering-skills/skills/audit-production-readiness ~/.codex/skills/
+```
+
+Or install the complete collection:
+
+```bash
+cp -R engineering-skills/skills/* ~/.codex/skills/
 ```
 
 Start a new Codex session and invoke it directly:
@@ -40,7 +69,7 @@ The other skill names work the same way. You can also point the bundled scripts 
 python3 skills/review-fail-closed-integrations/scripts/scan_integrations.py ../my-app
 ```
 
-See [examples](examples/README.md) for representative reports from all three helpers.
+See [examples](examples/README.md) for representative reports from selected helpers.
 
 ## Design principles
 

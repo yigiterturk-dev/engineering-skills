@@ -1,0 +1,4 @@
+interface:
+  display_name: "API Contract Audit"
+  short_description: "Find drift and risk across API boundaries"
+  default_prompt: "Use $audit-api-contracts to inventory this repository API surface and report contract drift, validation gaps, and compatibility risks."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Incident Handoff Pack"
+  short_description: "Build a factual actionable incident handoff"
+  default_prompt: "Use $build-incident-handoff to convert the available incident evidence into a privacy-safe timeline, current-state summary, and operator handoff."

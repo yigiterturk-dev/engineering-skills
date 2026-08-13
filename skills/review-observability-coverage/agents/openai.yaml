@@ -1,0 +1,4 @@
+interface:
+  display_name: "Observability Coverage Review"
+  short_description: "Map logs metrics traces and health signals"
+  default_prompt: "Use $review-observability-coverage to map this application observability evidence and identify operational blind spots."

@@ -57,3 +57,27 @@ Workflow files: 1
 ```
 
 The collector never invents production status, ownership, performance, or user metrics.
+
+## GitHub Actions trust boundaries
+
+```bash
+python3 skills/harden-github-actions/scripts/scan_workflows.py tests/fixtures/risky-system
+```
+
+The seeded fixture demonstrates four separate review candidates: repository-wide write permission, a privileged `pull_request_target` trigger, a mutable action reference, and event data expanded into a shell command. Exploitability still depends on the complete job and repository configuration.
+
+## Multi-tenant isolation
+
+```bash
+python3 skills/audit-multi-tenant-isolation/scripts/scan_tenant_boundaries.py ../my-saas
+```
+
+The helper inventories data access and flags locations without a nearby tenant marker. The skill then requires end-to-end tracing through authentication, repositories, row-level security, caches, storage, and jobs before reporting an isolation gap.
+
+## AI tool boundaries
+
+```bash
+python3 skills/review-ai-tool-boundaries/scripts/scan_ai_boundaries.py ../my-agent
+```
+
+The report maps model calls, tool definitions, possible side effects, durable memory, and dynamic execution. It does not attempt prompt-injection testing against live systems or execute tool side effects.

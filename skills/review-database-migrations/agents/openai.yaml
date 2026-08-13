@@ -1,0 +1,4 @@
+interface:
+  display_name: "Database Migration Review"
+  short_description: "Review migrations for rollout and data risk"
+  default_prompt: "Use $review-database-migrations to review these database migrations for locking, compatibility, rollback, and data-loss risks."
