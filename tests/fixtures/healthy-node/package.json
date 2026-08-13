@@ -1,0 +1,12 @@
+{
+  "name": "healthy-fixture",
+  "description": "A safe test fixture",
+  "scripts": {
+    "build": "echo build",
+    "lint": "echo lint",
+    "test": "echo test"
+  },
+  "dependencies": {
+    "example": "1.0.0"
+  }
+}

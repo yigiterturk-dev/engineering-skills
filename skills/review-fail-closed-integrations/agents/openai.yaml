@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fail-Closed Integration Review"
+  short_description: "Find unsafe secret and integration failure paths"
+  default_prompt: "Use $review-fail-closed-integrations to review this codebase for fail-open secrets, webhooks, cron jobs, and provider integrations."

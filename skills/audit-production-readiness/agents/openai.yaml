@@ -1,0 +1,4 @@
+interface:
+  display_name: "Production Readiness Audit"
+  short_description: "Audit repositories for release readiness evidence"
+  default_prompt: "Use $audit-production-readiness to audit this repository and produce an evidence-backed release readiness report."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Portfolio Evidence Pack"
+  short_description: "Turn repository facts into credible case studies"
+  default_prompt: "Use $build-portfolio-evidence-pack to turn this repository into an evidence-backed portfolio case study without inflated claims."
