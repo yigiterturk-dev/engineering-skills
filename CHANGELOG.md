@@ -2,6 +2,17 @@
 
 All notable changes to this project are documented here.
 
+## [0.2.1] - 2026-08-13
+
+### Added
+
+- Safe local installer with selection, dry-run, overwrite protection, and tests.
+- CodeQL scanning, Dependabot configuration, pull-request template, support guide, and code of conduct.
+
+### Changed
+
+- Pinned every GitHub Action to an immutable commit SHA.
+
 ## [0.2.0] - 2026-08-13
 
 ### Added

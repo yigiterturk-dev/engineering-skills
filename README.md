@@ -47,15 +47,17 @@ Clone the repository, then copy the skill you want into your Codex skills direct
 
 ```bash
 git clone https://github.com/moriana55/engineering-skills.git
-mkdir -p ~/.codex/skills
-cp -R engineering-skills/skills/audit-production-readiness ~/.codex/skills/
+cd engineering-skills
+python3 scripts/install_skills.py audit-production-readiness
 ```
 
 Or install the complete collection:
 
 ```bash
-cp -R engineering-skills/skills/* ~/.codex/skills/
+python3 scripts/install_skills.py --all
 ```
+
+The installer reads only this local clone, refuses to overwrite existing skills unless `--force` is provided, and supports `--dry-run`, `--list`, and a custom `--destination`.
 
 Start a new Codex session and invoke it directly:
 

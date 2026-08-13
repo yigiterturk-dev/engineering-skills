@@ -1,0 +1,4 @@
+name: Engineering Skills CodeQL config
+
+paths-ignore:
+  - tests/fixtures/**
