@@ -1,0 +1,26 @@
+name: Detection rule request
+description: Propose a narrow, testable review candidate.
+title: "[Rule]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: failure
+    attributes:
+      label: Failure hypothesis
+      description: What unsafe or misleading behavior should a reviewer investigate?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Minimal sanitized example
+      description: Include a positive case and, if possible, a safe case that must not match.
+    validations:
+      required: true
+  - type: textarea
+    id: boundaries
+    attributes:
+      label: False-positive boundaries
+      description: When would this pattern be safe or already protected elsewhere?
+    validations:
+      required: true

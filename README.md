@@ -1,6 +1,9 @@
 # Engineering Skills
 
+[![Engineering Skills — Evidence over adjectives](assets/social-preview.png)](https://github.com/moriana55/engineering-skills)
+
 [![CI](https://github.com/moriana55/engineering-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/moriana55/engineering-skills/actions/workflows/ci.yml)
+[![GitHub Release](https://img.shields.io/github/v/release/moriana55/engineering-skills?color=06b6d4)](https://github.com/moriana55/engineering-skills/releases)
 [![MIT License](https://img.shields.io/badge/license-MIT-0f172a.svg)](LICENSE)
 
 Three evidence-first agent skills for the awkward part of software work: deciding whether a repository is ready, finding integrations that fail open, and presenting engineering work without inflated claims.
@@ -37,6 +40,8 @@ The other skill names work the same way. You can also point the bundled scripts 
 python3 skills/review-fail-closed-integrations/scripts/scan_integrations.py ../my-app
 ```
 
+See [examples](examples/README.md) for representative reports from all three helpers.
+
 ## Design principles
 
 - Evidence beats adjectives.
@@ -54,6 +59,8 @@ python3 -m unittest discover -s tests -v
 for skill in skills/*; do python3 tests/validate_skill.py "$skill"; done
 ```
 
+Contributions are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md); new detection rules should include a focused fixture and regression test.
+
 ## Limitations
 
 These skills cannot prove deployed cloud configuration, runtime secrets, backups, alert delivery, compliance, or system security from source code alone. Confirm high-impact findings in context and use independent review for critical systems.
@@ -61,3 +68,5 @@ These skills cannot prove deployed cloud configuration, runtime secrets, backups
 ## License
 
 [MIT](LICENSE)
+
+If these skills save you review time, a star helps other engineers find the project.
