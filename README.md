@@ -1,9 +1,9 @@
 # Engineering Skills
 
-[![Engineering Skills — Evidence over adjectives](assets/social-preview.png)](https://github.com/moriana55/engineering-skills)
+[![Engineering Skills — Evidence over adjectives](assets/social-preview.png)](https://github.com/yigiterturk-dev/engineering-skills)
 
-[![CI](https://github.com/moriana55/engineering-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/moriana55/engineering-skills/actions/workflows/ci.yml)
-[![GitHub Release](https://img.shields.io/github/v/release/moriana55/engineering-skills?color=06b6d4)](https://github.com/moriana55/engineering-skills/releases)
+[![CI](https://github.com/yigiterturk-dev/engineering-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/yigiterturk-dev/engineering-skills/actions/workflows/ci.yml)
+[![GitHub Release](https://img.shields.io/github/v/release/yigiterturk-dev/engineering-skills?color=06b6d4)](https://github.com/yigiterturk-dev/engineering-skills/releases)
 [![MIT License](https://img.shields.io/badge/license-MIT-0f172a.svg)](LICENSE)
 
 Fourteen evidence-first agent skills for reviewing, understanding, shipping, operating, and presenting software repositories without hand-wavy conclusions.
@@ -46,7 +46,7 @@ Each skill includes a focused workflow, reference material, a dependency-free Py
 Clone the repository, then copy the skill you want into your Codex skills directory:
 
 ```bash
-git clone https://github.com/moriana55/engineering-skills.git
+git clone https://github.com/yigiterturk-dev/engineering-skills.git
 cd engineering-skills
 python3 scripts/install_skills.py audit-production-readiness
 ```
